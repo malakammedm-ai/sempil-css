@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تمرين عملي</title>
+  <style>
+    ul {
+      list-style: none; /* إزالة التعداد */
+      padding: 0;
+    }
+
+    ul li {
+      color: black; /* لون أسود لكل العناصر */
+      margin: 5px 0;
+    }
+
+    ul li:first-child {
+      font-weight: bold; /* العنصر الأول غامق */
+    }
+
+    ul li:hover {
+      color: blue; /* عند تمرير الماوس */
+    }
+
+    .box {
+      border: 1px solid black;
+      padding: 10px;
+      width: fit-content;
+      position: relative;
+      margin-top: 20px;
+    }
+
+    .box::before {
+      content: "*";
+      color: red;
+      margin-right: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- القائمة -->
+  <ul>
+    <li>العنصر الأول</li>
+    <li>العنصر الثاني</li>
+    <li>العنصر الثالث</li>
+    <li>العنصر الرابع</li>
+    <li>العنصر الخامس</li>
+  </ul>
+
+  <!-- مربع يحتوي على نص -->
+  <div class="box">هذا مربع يحتوي على نص</div>
+
+</body>
+</html>
